@@ -1,0 +1,106 @@
+FACOM31103	Programacao Procedimental
+FACOM31102	Introducao a Ciencia da Computacao
+GBC016	Logica para Computacao
+FACOM31201	Algoritmos e Estruturas de Dados I
+FACOM31202	Sistemas Digitais
+GBC033	Programacao Funcional
+GBC021	Profissao em Computacao e Informatica
+FACOM31303	Algoritmos e Estrutura de Dados II
+FACOM31303	Algoritmos e Estrutura de Dados II
+FACOM31306	Programacao Orientada a Objetos
+FACOM31305	Arquitetura e Org. de Computadores
+FACOM31304	ACE: Popularizacao Ciencia e Tecnologia
+GBC042	Teoria dos Grafos
+GBC043	Sistemas de Banco de Dados
+GBC025	Programacao Logica
+GBC045	Sistemas Operacionais
+FACOM31401	Principios e Padroes de Projeto
+FACOM31501	Engenharia de Software
+GBC044	Linguagens Formais e Autômatos
+GBC051	Computacao Cientifica e Otimizacao
+GBC052	Analise de Algoritmos
+GBC063	Inteligencia Artificial
+GBC053	Gerenciamento de Banco de Dados
+GBC054	Modelagem de Software
+GBC055	Programacao Orientada a Objetos 2
+GBC056	Arquitetura de Redes de Computadores
+FACOM31502	ACE - Informatica e Sociedade
+FACOM31601	Otimizacao
+GBC216	Processamento Digital de Imagens
+GBC062	Teoria da Computacao
+GBC064	Engenharia de Software
+GBC065	Modelagem e Simulacao
+GBC073	Inteligencia Computacional
+GBC073	Inteligencia Computacional
+GBC066	Arquiteturas de Redes TCP/IP
+FACOM31706	Programacao para Internet
+GBC071	Construcao de Compiladores
+FACOM31704	Metodologia
+GBC074	Sistemas Distribuidos
+GBC204	Computacao Grafica
+GBC082	Projeto de Graduacao 2
+GBC083	Seguranca da Informacao
+GBC230	Topicos Especiais IA - Redes neurais
+GBC223	Resolucao de Problemas
+GSI004	Programacao Funcional
+GSI008	Sistemas Digitais
+GSI009	Profissao em Sistemas de Informacao
+GSI010	Programacao Logica
+GSI011	Estrutura de Dados 2
+GSI016	Banco de Dados 1
+GSI018	Sistemas Operacionais
+GSI019	Programacao para Internet
+GSI020	Programacao Orientada a Objetos 2
+GSI021	Banco de Dados 2
+GSI023	Redes de Computadores
+GSI024	Organizacao e Recuperacao da Informacao
+GSI025	Modelagem de Software
+GSI027	Otimizacao
+GSI028	Sistemas Distribuidos
+GSI030	Engenharia de Software
+GSI033	Gerencia de Projetos de TI
+GSI034	Projeto e Desenvolvimento Sistemas Inf. 1
+GSI035	Auditoria e Seguranca da Informacao
+GSI037	IHC
+GSI038	Projeto e Desenvolvimento Sistemas Inf. 2
+GSI039	Trabalho de Conclusao de Curso I
+GSI040	Trabalho de Conclusao de Curso II
+FACOM32101	Informatica e Sociedade
+FACOM32102	Algoritmos e Programacao I
+FACOM32102	Algoritmos e Programacao I
+FACOM32102	Algoritmos e Programacao I
+FACOM32102	Algoritmos e Programacao I
+FACOM32104	Introducao aos Sistemas de Informacao
+FACOM32105	Logica para Computacao
+FACOM32105	Logica para Computacao
+FACOM33201	Algoritmos e Programacao II
+FACOM33201	Algoritmos e Programacao II
+FACOM32301	ACE: Informatica e Sociedade
+FACOM32302	Estrutura de Dados I
+FACOM32303	Arquitetura e Organizacao de Computadores
+FACOM32303	Arquitetura e Organizacao de Computadores
+FACOM32305	Programacao Orientada a Objetos
+FACOM32401	Banco de Dados I
+FACOM32401	Banco de Dados I
+FACOM32402	Estrutura de Dados II
+FACOM32402	Estrutura de Dados II
+FACOM32403	Processo de Desenvolvimento de Software
+FACOM32404	Sistemas Operacionais
+FACOM32304	Banco de Dados II
+FACOM32502	Gestao da Qualidade de Software
+FACOM32503	Programacao para Dispositivos Moveis
+FACOM32504	Redes de Computadores
+FACOM32501	ACE: Popularizacao de Ciencia e Tecnologia
+FACOM32602	Ciencia de Dados I
+FACOM32603	Desenvolvimento Web I
+FACOM32604	Gerencia de Projetos em TI
+FACOM32605	Organizacao e Recuperacao da Informacao
+FACOM32606	Sistemas Distribuidos
+FACOM32601	ACE: Transformacao Digital na Sociedade  
+FACOM32701	Ciencia de Dados II
+FACOM32702	Desenvolvimento Web II
+FACOM32704	Interacao Humano-Computador
+FACOM32705	Pesquisa Operacional
+FACOM32703	Projeto de Graduacao I
+FACOM32804 	Seguranca da Informacao
+FACOM32803	Projeto de Graduacao II

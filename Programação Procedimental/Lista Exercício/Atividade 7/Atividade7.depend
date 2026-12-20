@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1766081503 source:c:\códigos\ufu\atividade7\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+
+1766081413 c:\códigos\ufu\atividade7\lista.h
+
+1766081928 source:c:\códigos\ufu\atividade7\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lista.h"
+

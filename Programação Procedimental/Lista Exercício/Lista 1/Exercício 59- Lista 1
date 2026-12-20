@@ -1,0 +1,29 @@
+/*Com relação ao exercício anterior, calcule agora a média da turma em cada prova e na nota final.
+*/
+
+#include<stdio.h>
+
+int main(){
+int notas[10][3];
+int f[10], final;
+for(int i=0; i<10;i++){
+	for(int j=0; j<3;j++){
+printf ("Digite a nota do aluno %d na prova %d", i+1, j+1);
+
+printf ("\n");
+
+scanf("%d", &notas[i][j]);
+final+= notas[i][j];
+}
+}
+int p1=0, p2=0, p3=0;
+	for(int i=0; i<10;i++){
+        p1+=notas[i][0];
+        p2+= notas[i][1];
+        p3+= notas[i][2];
+}
+	printf ("A média da turma:\n Na prova 1 eh: %d\n Na prova 2 eh: %d\n Na prova 3 eh: %d\n Na nota final eh: %d\n", p1/10, p2/10, p3/10, final/30);
+
+
+    return 0;
+}

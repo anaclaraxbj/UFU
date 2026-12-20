@@ -1,0 +1,32 @@
+/* Faça um programa C que leia um arquivo texto e mostre na tela quantas letras são vogais e quantas
+são consoantes. */
+
+#include<stdio.h>
+#include<stdlib.h>
+#include <ctype.h>
+
+int main(){
+    FILE * fp;
+fp= fopen("arq.txt", "r");
+if(fp==NULL){
+    printf("Erro na abertura do arquivo. \n");
+    exit(1);
+}
+int s;
+int v=0, c=0;
+
+while((s= fgetc(fp)) != EOF){
+    if(isalpha(s)){
+        char ch= tolower(s);
+        if(ch=='a' || ch=='e' || ch=='i' || ch=='o' ||ch=='u' ){
+        v++; 
+    }
+    else{
+        c++;
+    }
+}}
+printf("Vogais: %d \nConsoantes: %d \n", v, c);
+
+fclose(fp);
+    return 0;
+}

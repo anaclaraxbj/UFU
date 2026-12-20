@@ -1,0 +1,23 @@
+/* Escreva um programa C para gerar, em
+um arquivo, as tabuadas de 1 a 10 */
+
+#include<stdio.h>
+#include<stdlib.h>
+#include <ctype.h>
+
+int main(){
+    FILE * fp;
+fp= fopen("tabuada.txt", "r");
+if(fp==NULL){
+    printf("Erro na abertura do arquivo. \n");
+    exit(1);
+}
+char s;
+int a, b=1, c;
+for(int i=0; i<10; i++){
+fprintf(fp, "%s", "| %d x %d= %d|\n");
+}
+
+fclose(fp);
+    return 0;
+}
